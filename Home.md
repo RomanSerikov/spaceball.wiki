@@ -8,5 +8,3 @@
 
 
 ###### *но это не точно
-
-![screen shot 2017-12-19 at 20 46 55](https://user-images.githubusercontent.com/11049859/34170942-c4df6804-e4fd-11e7-8814-7ed71e359f7a.png)
